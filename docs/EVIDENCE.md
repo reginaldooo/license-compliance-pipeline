@@ -18,10 +18,11 @@ This file lets a reviewer check that the pipeline runs on its own, without takin
 This table is rewritten by a workflow after each digest run. Runs older than 7 days are dropped on purpose.
 
 <!-- runs:start -->
-15 runs in the last 7 days: 15 scheduled, 0 manual; 15 succeeded, 0 failed.
+14 runs in the last 7 days: 14 scheduled, 0 manual; 14 succeeded, 0 failed.
 
 | Run time (UTC) | Trigger | Result | Link |
 |---|---|---|---|
+| 2026-12-01 18:49 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/46719194149) |
 | 2026-11-30 21:07 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/46513331755) |
 | 2026-11-30 19:52 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/46499936478) |
 | 2026-11-30 11:14 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/46407377754) |
@@ -35,8 +36,6 @@ This table is rewritten by a workflow after each digest run. Runs older than 7 d
 | 2026-11-25 17:43 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/45667818897) |
 | 2026-11-25 10:57 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/45599878806) |
 | 2026-11-24 19:27 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/45470405423) |
-| 2026-11-24 18:32 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/45460584028) |
-| 2026-11-24 12:06 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/45390393536) |
 <!-- runs:end -->
 
 ## Limits of this evidence
