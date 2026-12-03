@@ -29,7 +29,7 @@ This file lets a reviewer check that the pipeline runs on its own, without takin
 Notes on this screenshot:
 
 - It was taken by hand from the inbox. The sender and recipient addresses are blacked out, and nothing else was edited.
-- It shows the email arrives and is readable. It does not show how the run started. To see whether it was `scheduled` or `manual`, open the daily digest workflow runs. Only a `scheduled` run counts as unattended.
+- It shows the email arrives and is readable. It came from the run of 2026-12-03 08:35 UTC, which the table below lists as `scheduled`, so cron started it and nobody triggered it by hand. That table keeps only 7 days, so this link will age out.
 - Dates in the table follow the run date. A notice deadline is the renewal date minus `notice_days`, so a renewal on 2027-03-25 can have its deadline in 22 days.
 
 ## Recent runs (last 7 days)

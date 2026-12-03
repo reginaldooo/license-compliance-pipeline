@@ -127,7 +127,7 @@ What this email shows:
 - **Subject.** `[License digest] Paris 2026-12-03: 12 high, 31 alerts` counts the alerts for the Paris site only: 12 are high severity, 31 in all.
 - **Table.** The digest keeps the 10 highest ranked alerts. Here all 10 are high: six `installs_over_entitlement` and four `renewal_30`. The other 21 alerts are counted in the subject but not listed.
 - **Footer.** The 637 idle seats and 67 open data quality issues are org-wide, because seats carry no site. The email also names the data scenario of the day (`borderline` here) and says the data is synthetic.
-- **Limits.** The sender and recipient addresses are blacked out. One screenshot shows the email arrives and reads well. It does not show the run was scheduled, so check the run history in [docs/EVIDENCE.md](docs/EVIDENCE.md).
+- **Limits.** The sender and recipient addresses are blacked out. It came from the scheduled run of 2026-12-03 at 08:35 UTC (09:35 in Paris), listed in the run history in [docs/EVIDENCE.md](docs/EVIDENCE.md). One screenshot shows the email arrives and reads well. It does not show accuracy on real data.
 
 Schedules (`.github/workflows/daily-digest.yml`), Monday to Friday:
 
