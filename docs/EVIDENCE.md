@@ -11,7 +11,26 @@ This file lets a reviewer check that the pipeline runs on its own, without takin
 | Each scheduled run uses a different scenario and records its own quality score | `scenario`, `alert_precision`, `alert_recall`, `dq_*` and `match_*` columns in `pipeline_run_log`, and a table on each Actions run page | Open a run, then its Summary tab |
 | It runs unattended on a schedule | The table below, built from the [Daily digest workflow runs](https://github.com/reginaldooo/license-compliance-pipeline/actions/workflows/daily-digest.yml) | Open any run link. Rows marked `scheduled` started by cron, `manual` ones were started by hand |
 | Results land in BigQuery | The `pipeline_run_log` table has one row per run with row counts, issue count, and status | Query it in the BigQuery console |
-| The digest email arrives | Screenshots in [`docs/evidence/`](https://github.com/reginaldooo/license-compliance-pipeline/tree/main/docs/evidence), added by hand with personal addresses cropped | Open the image files |
+| The digest email arrives | The Paris digest of 2026-12-03 in [`docs/evidence/`](https://github.com/reginaldooo/license-compliance-pipeline/tree/main/docs/evidence), added by hand with personal addresses blacked out. Notes below | Open the image file |
+
+## Digest email, Paris, 2026-12-03
+
+![Paris digest email for 2026-12-03](evidence/digest-email-paris-2026-12-03.png)
+
+| What the email shows | What to take from it |
+|---|---|
+| Subject `[License digest] Paris 2026-12-03: 12 high, 31 alerts` | The count covers the Paris site only. 12 of the 31 alerts are high severity |
+| Ten rows, all high: six `installs_over_entitlement`, four `renewal_30` | The digest lists the top 10 by rank. The other 21 alerts are counted but not listed |
+| Examples such as 1,642 installs against 1,373 seats entitled, and a notice deadline in 13 days | Each row is one alert with the numbers behind it, so a reader can act without opening a dashboard |
+| `Org-wide: 637 seats unused for more than 90 days. Data quality: 67 open issues.` | Idle seats are org-wide because seats carry no site. Data quality issues are counted for the whole run |
+| `Data scenario today: borderline.` | Each day runs one of six scenarios, so the email tells the reader how hard the day's data was |
+| Footer `All data is synthetic and generated for a portfolio project.` | Product names are real vendors, but the contracts, owners, and counts are generated |
+
+Notes on this screenshot:
+
+- It was taken by hand from the inbox. The sender and recipient addresses are blacked out, and nothing else was edited.
+- It shows the email arrives and is readable. It does not show how the run started. To see whether it was `scheduled` or `manual`, open the daily digest workflow runs. Only a `scheduled` run counts as unattended.
+- Dates in the table follow the run date. A notice deadline is the renewal date minus `notice_days`, so a renewal on 2027-03-25 can have its deadline in 22 days.
 
 ## Recent runs (last 7 days)
 
