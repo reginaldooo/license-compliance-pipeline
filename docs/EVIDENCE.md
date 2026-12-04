@@ -37,10 +37,11 @@ Notes on this screenshot:
 This table is rewritten by a workflow after each digest run. Runs older than 7 days are dropped on purpose.
 
 <!-- runs:start -->
-13 runs in the last 7 days: 13 scheduled, 0 manual; 13 succeeded, 0 failed.
+14 runs in the last 7 days: 14 scheduled, 0 manual; 14 succeeded, 0 failed.
 
 | Run time (UTC) | Trigger | Result | Link |
 |---|---|---|---|
+| 2026-12-04 16:48 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/47380105745) |
 | 2026-12-04 15:35 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/47366514992) |
 | 2026-12-04 02:55 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/47255298786) |
 | 2026-12-03 10:05 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/47082485811) |
