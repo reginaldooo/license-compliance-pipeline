@@ -41,6 +41,7 @@ This table is rewritten by a workflow after each digest run. Runs older than 7 d
 
 | Run time (UTC) | Trigger | Result | Link |
 |---|---|---|---|
+| 2026-12-04 15:35 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/47366514992) |
 | 2026-12-04 02:55 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/47255298786) |
 | 2026-12-03 10:05 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/47082485811) |
 | 2026-12-03 08:35 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/47067809065) |
@@ -53,7 +54,6 @@ This table is rewritten by a workflow after each digest run. Runs older than 7 d
 | 2026-11-30 11:14 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/46407377754) |
 | 2026-11-27 18:01 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/46046349426) |
 | 2026-11-27 17:07 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/46039282349) |
-| 2026-11-27 10:37 | scheduled | success | [run](https://github.com/reginaldooo/license-compliance-pipeline/actions/runs/45983719996) |
 <!-- runs:end -->
 
 ## Limits of this evidence
